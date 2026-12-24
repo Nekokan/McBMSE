@@ -6,7 +6,7 @@ BMSEと同じ使用感を目指し、一部コードを流用しています。
 
 
 McBMSE is a BMS editor designed exclusively for macOS. 
-It's intended to the same usability as BMSE and partialy uses the ported source code from BMSE.
+It's intended for the same usability as BMSE and partialy uses the ported source code from BMSE.
 
 
 
