@@ -23,6 +23,7 @@ Steps to reproduce the behavior:
 If it's needed, add screenshots to help explain your problem.
 
 **操作環境 Environment:**
+ - CPU: Apple or Intel
  - macOS version: xx.xx.xx
  - McBMSE version: xx.xx.xx
 
