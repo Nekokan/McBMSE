@@ -1,5 +1,5 @@
 
-# McBMSE
+# McBMSE - macOS Native Be-Music Sequence Editor
 
 McBMSEはmacOS専用のBMSエディターです。
 BMSEと同じ使用感を目指し、一部コードを流用しています。
